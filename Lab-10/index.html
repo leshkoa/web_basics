@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя бібліотека</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Моя бібліотека</h1>
+        <p>Що почитати на вихідних</p>
+        <button id="themeBtn">Темна тема</button>
+    </header>
+
+    <nav>
+        <a href="#about">Про сайт</a>
+        <a href="#books">Книги</a>
+        <a href="#contact">Відгук</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>Про сайт</h2>
+            <p>Тут зібрані мої улюблені книги. Обирайте, що прочитати наступним.</p>
+        </section>
+
+        <section id="books">
+            <h2>Книги</h2>
+            <p>У моєму списку: <span id="count">0</span></p>
+            <div class="cards">
+            <div class="card">
+                <h3>Гаррі Поттер і філософський камінь</h3>
+                <p><b>Фентезі, 1997</b></p>
+                <p>Хлопчик дізнається, що він чарівник, і їде вчитися в Гоґвортс.</p>
+                <button class="want">Хочу прочитати</button>
+            </div>
+            <div class="card">
+                <h3>Відьмак. Останнє бажання</h3>
+                <p><b>Фентезі, 1993</b></p>
+                <p>Збірка оповідань про мисливця на чудовиськ Ґеральта.</p>
+                <button class="want">Хочу прочитати</button>
+            </div>
+            <div class="card">
+                <h3>Гобіт</h3>
+                <p><b>Фентезі, 1937</b></p>
+                <p>Більбо вирушає з гномами по скарб, який стереже дракон.</p>
+                <button class="want">Хочу прочитати</button>
+            </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Залиште відгук</h2>
+            <form id="form">
+                <input type="text" id="name" placeholder="Ваше ім'я">
+                <textarea id="text" placeholder="Ваш відгук"></textarea>
+                <button type="submit">Надіслати</button>
+            </form>
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Лешко Артур, 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

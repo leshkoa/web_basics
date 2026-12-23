@@ -1,0 +1,87 @@
+body {
+    font-family: Georgia, serif;
+    background: #f0f8ff;
+    color: #222;
+    line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    background: #4682b4;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: #35648c;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+button {
+    background: #4682b4;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.card button.added {
+    background: green;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 8px;
+}
+
+footer {
+    text-align: center;
+}
+
+body.dark {
+    background: #222;
+    color: white;
+}
+
+.dark .card {
+    background: #444;
+}
+
+@media (max-width: 600px) {
+    .cards {
+        flex-direction: column;
+    }
+}
